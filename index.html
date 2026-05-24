@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hasil Kebun Nusantara</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <nav>
+            <h1>🌿 Hasil Kebun Nusantara</h1>
+
+            <ul>
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#tentang">Tentang</a></li>
+                <li><a href="#produk">Produk</a></li>
+                <li><a href="#galeri">Galeri</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+        </nav>
+
+        <section class="hero" id="home">
+            <h2>Hasil Pertanian Berkualitas</h2>
+            <p>
+                Menyediakan hasil kebun segar langsung dari petani Indonesia.
+            </p>
+
+            <button onclick="pesanSekarang()">
+                Pesan Sekarang
+            </button>
+        </section>
+    </header>
+
+    <!-- TENTANG -->
+    <section class="tentang" id="tentang">
+        <h2>Tentang Kami</h2>
+
+        <p>
+            Kami adalah penyedia hasil pertanian dan perkebunan seperti sayur,
+            buah, kopi, dan rempah-rempah berkualitas tinggi.
+            Produk kami dipanen langsung dari kebun pilihan.
+        </p>
+    </section>
+
+    <!-- PRODUK -->
+    <section class="produk" id="produk">
+
+        <h2>Produk Hasil Kebun</h2>
+
+        <div class="card-container">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?q=80&w=1200&auto=format&fit=crop" alt="">
+                <h3>Apel Segar</h3>
+                <p>Buah apel berkualitas premium dan segar.</p>
+                <button>Beli</button>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=1200&auto=format&fit=crop" alt="">
+                <h3>Sayur Organik</h3>
+                <p>Sayuran sehat tanpa pestisida.</p>
+                <button>Beli</button>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1200&auto=format&fit=crop" alt="">
+                <h3>Kopi Nusantara</h3>
+                <p>Kopi pilihan dari dataran tinggi Indonesia.</p>
+                <button>Beli</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- GALERI -->
+    <section class="galeri" id="galeri">
+
+        <h2>Galeri Kebun</h2>
+
+        <div class="galeri-container">
+            <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?q=80&w=1200&auto=format&fit=crop">
+            <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?q=80&w=1200&auto=format&fit=crop">
+            <img src="https://images.unsplash.com/photo-1471193945509-9ad0617afabf?q=80&w=1200&auto=format&fit=crop">
+            <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?q=80&w=1200&auto=format&fit=crop">
+        </div>
+
+    </section>
+
+    <!-- STATISTIK -->
+    <section class="statistik">
+
+        <div class="box">
+            <h3 id="petani">0</h3>
+            <p>Petani Mitra</p>
+        </div>
+
+        <div class="box">
+            <h3 id="produkCount">0</h3>
+            <p>Produk Kebun</p>
+        </div>
+
+        <div class="box">
+            <h3 id="pelanggan">0</h3>
+            <p>Pelanggan</p>
+        </div>
+
+    </section>
+
+    <!-- KONTAK -->
+    <section class="kontak" id="kontak">
+
+        <h2>Kontak Kami</h2>
+
+        <form>
+            <input type="text" placeholder="Nama">
+            <input type="email" placeholder="Email">
+            <textarea placeholder="Pesan"></textarea>
+
+            <button type="submit">
+                Kirim Pesan
+            </button>
+        </form>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Hasil Kebun Nusantara | Website Pertanian Modern</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
